@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "syndicate-os",
+      "runtimeExecutable": "/Users/user/.bun/bin/bun",
+      "runtimeArgs": ["dev"],
+      "port": 3000
+    }
+  ]
+}
